@@ -1,0 +1,27 @@
+# Java / IDE
+*.class
+*.log
+*.tmp
+*.swp
+
+# Build output
+out/
+target/
+build/
+.gradle/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# JavaFX / runtime artifacts
+*.hprof
